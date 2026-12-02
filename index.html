@@ -139,7 +139,8 @@
     }
 
     #latest,
-      #more,
+    #explore,
+    #traditional,
     #about {
       scroll-margin-top: 5.5rem;
     }
@@ -244,7 +245,7 @@
       transform: none;
     }
 
-    @media (max-width: 560px) {
+    @media (max-width: 760px) {
       header {
         flex-direction: column;
         align-items: flex-start;
@@ -258,9 +259,20 @@
       }
 
       #latest,
-      #more,
+      #explore,
+      #traditional,
       #about {
         scroll-margin-top: 7rem;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 0.5rem 0.75rem;
+      }
+
+      .header-link {
+        font-size: 0.6rem;
+        letter-spacing: 0.1em;
       }
     }
 
@@ -279,7 +291,8 @@
     </div>
     <nav>
       <a class="header-link" href="#latest">Latest</a>
-      <a class="header-link" href="#more">More</a>
+      <a class="header-link" href="#explore">Explore</a>
+      <a class="header-link" href="#traditional">Traditional</a>
       <a class="header-link" href="#about">About</a>
       <a class="header-link" href="#contact">Contact</a>
     </nav>
@@ -297,18 +310,24 @@
       </div>
     </section>
 
-    <section class="work" id="more">
+    <section class="work" id="explore">
       <div class="work-head reveal">
-        <h2 class="section-title">More</h2>
+        <h2 class="section-title">Explore</h2>
       </div>
       <div class="frame reveal">
         <iframe
           src="https://www.youtube.com/embed/qNJJxU45P1A?rel=0&modestbranding=1&color=white"
-          title="More"
+          title="Explore"
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowfullscreen
         ></iframe>
+      </div>
+    </section>
+
+    <section class="work" id="traditional">
+      <div class="work-head reveal">
+        <h2 class="section-title">Traditional</h2>
       </div>
     </section>
 
