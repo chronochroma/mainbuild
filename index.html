@@ -180,6 +180,10 @@
       overflow: hidden;
     }
 
+    .frame + .frame {
+      margin-top: clamp(1rem, 2.5vw, 2.5rem);
+    }
+
     .frame video,
     .frame iframe {
       width: 100%;
@@ -332,6 +336,11 @@
       <div class="frame reveal">
         <video controls playsinline preload="metadata" poster="https://image.mux.com/pP3sxWonyQnJiRT00GVcyi0188VlFShyVTQcEmKtlZvJE/thumbnail.jpg">
           <source src="https://stream.mux.com/pP3sxWonyQnJiRT00GVcyi0188VlFShyVTQcEmKtlZvJE/720p.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="frame reveal">
+        <video controls playsinline preload="metadata" poster="https://image.mux.com/Ax1RUSf2GTOf02V4RRO00t99vLSt1aGI62dejKlB8o2a00/thumbnail.jpg">
+          <source src="https://stream.mux.com/Ax1RUSf2GTOf02V4RRO00t99vLSt1aGI62dejKlB8o2a00/720p.mp4" type="video/mp4" />
         </video>
       </div>
     </section>
